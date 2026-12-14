@@ -1,10 +1,6 @@
 # Shreeji Kumawat - Engineering Portfolio
 
-### Mechanical & Aerospace Engineer | CFD • Aeroelastics • Autonomous Systems | Published Researcher
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shreejik-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/shreejik)
-[![Email](https://img.shields.io/badge/Email-shreejikumawat@gmail.com-red?style=flat&logo=gmail)](mailto:shreejikumawat@gmail.com)
-[![Portfolio](https://img.shields.io/badge/GitHub-achilles--05-black?style=flat&logo=github)](https://github.com/achilles-05)
+### Mechanical & Aerospace Engineer | Published Researcher
 
 ## About Me
 
@@ -22,22 +18,6 @@ among fewer than 2% of Indian submissions accepted to this conference.
 
 My long-term focus is advanced aerodynamics and energy systems engineering, with the
 goal of contributing to next-generation UAV and wind energy technology at a global level.
-
-
-## Key Achievements
-
-| | |
-|---|---|
-| 📄 **ICSV32 Published Researcher** | Accepted at 32nd Intl. Congress on Sound & Vibration, Istanbul 2026 - 10/10 Reviewer scores |
-| 🥇 **WorldQuant Brain - Gold Level** | Ranked 27X in India, 3,4XX globally across the WorldQuant Challenge |
-| 🏆 **AI Student of the Year - 1st Place** | Perfect 100/100 evaluation score, Mechanics & Aerospace category, 2025 |
-| 🏆 **IEEE Robotics - 1st Place** | Urban Rescue Bot CAD Design Competition, 2025 |
-| 🚀 **Smart India Hackathon SIH2026** | Cold-gas thruster static test stand, Aerospace Category, 2026 |
-| 🎯 **BITS Pilani APOGEE - National Finalist** | Top 10 Nationally, F1 Rear Wing Airfoil Design Challenge 2026 |
-| 🌍 **IAAC - AIR 3, Gold Honor** | International Astrophysics & Astronomy Competition, 2022 |
-| ⭐ **CGPA 9.5/10** | Mahindra University - Batch Rank 1|
-| 💰 **Merit Scholarship** | Rs. 4 Lakhs awarded for academic excellence, Mahindra University |
-
 
 ## Technical Skills
 
@@ -167,46 +147,16 @@ tensile-tested them to failure on a universal testing machine.
 > 🔬 **Materials Science Laboratory, Mahindra University, Nov 2025**
 
 
-### 12 · Thermal & Fluids Laboratories
-**`Fluid Mechanics` `Heat Transfer` `Refrigeration` `Python`**
-
-Ran pump-curve, flowmeter, pipe-friction and heat exchanger experiments and a
-vapour-compression refrigeration test rig, writing up results in lab reports.
-
-> 🔬 **Fluid Mechanics and Workshop Laboratories, Mahindra University, 2024 – 2026**
-
 
 ## Industry Experience
 
 **MMAPT Robotics, Bosch Australia** — *Robotics & Automation Intern* `Aug – Oct 2026`
-Operated and maintained an automated product-processing line with a 6-axis robotic arm;
-re-aligned grippers and fixtures and diagnosed sensor and camera-trigger faults. Supported
-thermal testing of assemblies and wrote Python scripts flagging out-of-limit readings.
-
 **Megha Engineering & Infrastructures Ltd. [MEIL]** — *Mechanical Engineering Summer Intern, Power Plant Projects* `May – Jul 2026`
-Supported installation, hydrostatic pressure testing and pre-commissioning of piping,
-valves and equipment skids, inspecting lines against P&IDs. Produced 3D models, fabrication
-drawings and technical documentation for fabrication and site teams.
-
 **WindStream Technologies Pvt. Ltd.** — *CFD Intern* `Jan – Mar 2026`
-Raised simulated helical VAWT power output by 50% (1 kW → 1.5 kW) through parametric
-CFD optimisation and fluid-structure interaction assessments.
-
 **Feynman Aerospace** — *Engineering Aerodynamics Intern* `Nov 2025 – Jan 2026`
-CFD-based aerodynamic analysis of UAV and small-aircraft configurations; airfoil
-selection and geometry refinement.
-
 **Skyline Space** — *Payload Integration Intern* `Sep – Nov 2025`
-Designed, built and integrated the payload power distribution board and wiring harness
-for a 12 kg VTOL drone; ran vibration and thermal tests on the hardware.
-
 **Mahindra University Labs** — *Research Intern* `Jan – Jul 2025`
-Thin Films Lab (FMR experiments, LabVIEW/Python instrumentation) and Fluid & Heat
-Transfer Lab (immersion cooling simulation for Li-Ion battery packs).
-
 **Extrive Innovations Pvt. Ltd.** — *Mechanical Design Intern (CAD)* `Oct – Dec 2024`
-Autodesk Inventor modelling for exosuit manufacturing.
-
 
 *Currently based in Melbourne, Australia. Open to research collaborations,
 internship opportunities, and conversations about aerospace, CFD, and
