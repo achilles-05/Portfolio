@@ -24,4 +24,13 @@ MATLAB, Simulink, Onramp
 
 ![1](6.png)
 
+## Files in This Folder
 
+| File | Description |
+|------|-------------|
+| `1.png` | Drone following the track in the 3D simulation |
+| `2.png` | Top-level Simulink model |
+| `3.png` | Track view with the binary path mask and camera feed |
+| `4.png` | Image-processing and path-detection logic |
+| `5.png` | State estimator |
+| `6.png` | Flight logic states: move, turn, hover and land |
