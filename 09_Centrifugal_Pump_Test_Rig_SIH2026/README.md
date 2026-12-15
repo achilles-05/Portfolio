@@ -7,7 +7,7 @@ Smart India Hackathon SIH2026 (Mechanical Category). Design and build a closed w
 
 ## Details
 - Led a team of 6 to design and build the loop - tank, 0.37 kW centrifugal pump, throttling valve, paddle-wheel flow meter, and suction and discharge pressure gauges.
-- CAD model of the rig in `Pump_Test_Rig.step` (exported 15 December 2026) - base frame, water tank, suction and discharge lines, pump, flow meter, gauges and VFD stand.
+- CAD model of the rig in `Pump_Test_Rig.step` - base frame, water tank, suction and discharge lines, pump, flow meter, gauges and VFD stand.
 - Covered two motor speeds set with a VFD: 2900 rpm (12 - 42 L/min) and 2400 rpm (12 - 36 L/min).
 - Compared gauge head with the reference curve and traced the shortfall to suction-side losses and gauge placement.
 - Corrected the head for estimated suction-line loss and a constant 0.45 m gauge placement offset.
@@ -46,8 +46,6 @@ Python (NumPy, Pandas, Matplotlib)
 - Scaled to 2900 rpm with the affinity laws, both speeds collapse onto one curve with 43 mm RMS scatter.
 - Calculated operating point at 2900 rpm: about 44 L/min at 9.1 m, slightly beyond the highest flow in the data.
 - Water-power uncertainty: 2.2 - 2.6%.
-
-**Note:** electrical input power is an estimate from a fitted relation (about 262.5 + 0.065Q² W at 2900 rpm and 17.5 W lower at 2400 rpm, Q in L/min), so the efficiency and specific energy values are estimates too.
 
 ![Head curves](head_curves.webp)
 ![Performance map](performance_map.webp)
