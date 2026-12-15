@@ -55,3 +55,9 @@ AOI Grid (Serpentine) → Feasibility Filter (Off-Nadir ≤ 59.2°)
 
 **Final Score: 1.2756**
 
+## Files in This Folder
+
+| File | Description |
+|------|-------------|
+| `my_submission.py` | Submitted scheduling algorithm (Python, NumPy, SGP4) |
+| `418HackathonTM2S.pptx` | Team presentation |
