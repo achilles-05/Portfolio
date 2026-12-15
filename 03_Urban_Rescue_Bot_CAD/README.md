@@ -21,3 +21,5 @@ Fusion 360
 |------|-------------|
 | `Roboverse Comp Main Body v1.mp4` | Video of the robot CAD model |
 | `bot.png` | Render of the robot |
+
+[Back to main portfolio](../README.md)
