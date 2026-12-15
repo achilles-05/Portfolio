@@ -1,18 +1,51 @@
-# Centrifugal Pump Test Rig - Smart India Hackathon 2026
+# Centrifugal Pump Test Rig - Smart India Hackathon SIH2026
 
-**Mechanical Category, March 2026. Top 30 nationally, judges' score 94%.**
+**`Pump Testing` `Python` `VFD Speed Control` `Affinity Laws` `System Curves` `Uncertainty Analysis`**
 
 ## Objective
-Design and build a closed water test loop, measure the performance of a centrifugal pump and compare it with the problem-statement curve.
+Smart India Hackathon SIH2026 (Mechanical Category). Design and build a closed water test loop for a 0.37 kW centrifugal pump and compare its head-flow performance with the problem-statement reference curve.
 
-## Rig
-Built by a 6-member team, which I led. The loop has a tank, a 0.37 kW centrifugal pump, a throttling valve, a paddle-wheel flow meter, and suction and discharge pressure gauges. A VFD sets the motor speed.
+## Details
+- Led a team of 6 to design and build the loop - tank, 0.37 kW centrifugal pump, throttling valve, paddle-wheel flow meter, and suction and discharge pressure gauges.
+- Covered two motor speeds set with a VFD: 2900 rpm (12 - 42 L/min) and 2400 rpm (12 - 36 L/min).
+- Compared gauge head with the reference curve and traced the shortfall to suction-side losses and gauge placement.
+- Corrected the head for estimated suction-line loss and a constant 0.45 m gauge placement offset.
+- Checked the two speeds against each other with the affinity laws.
+- Built a system curve and calculated the operating point in Python.
+- Scored 94% from the judges and ranked in the top 30 nationally.
 
-## Testing
-Measured head and efficiency against flow at two motor speeds.
+## Analysis Steps
+1. Load `pump_test_data.csv` and calculate water power from flow and corrected head.
+2. Calculate the head deficit against the reference curve at each point.
+3. Plot head-flow and efficiency-flow curves for both speeds.
+4. Intersect the 2900 rpm pump curve with the system curve (2.0 m static head, K = 0.0037 m/(L/min)²).
+5. Estimate water-power uncertainty from ±2% flow and ±0.10 m head.
 
-## Findings
-Measured head came in 14% below the problem-statement curve. The gap was traced to suction-side losses and gauge placement.
+Run `python pump_analysis.py` with the CSV in the same folder.
 
-## Report
-Wrote a 10-page test report with an uncertainty analysis, a system curve and the operating-point calculation.
+## Tools Used
+Python (NumPy, Pandas, Matplotlib)
+
+## Results
+
+| Speed [rpm] | Flow [L/min] | Gauge head [m] | Reference head [m] | Corrected head [m] | Gauge deficit | Efficiency (est.) |
+|------|------|------|------|------|------|------|
+| 2900 | 12 | 11.29 | 11.97 | 12.02 | 5.7% | 8.7% |
+| 2900 | 24 | 10.19 | 11.29 | 11.24 | 9.7% | 14.7% |
+| 2900 | 36 | 8.60 | 10.14 | 10.16 | 15.2% | 17.3% |
+| 2900 | 42 | 7.55 | 9.40 | 9.45 | 19.7% | 17.2% |
+| 2400 | 12 | 7.43 | 8.12 | 8.16 | 8.5% | 6.3% |
+| 2400 | 24 | 6.38 | 7.44 | 7.43 | 14.2% | 10.3% |
+| 2400 | 36 | 4.70 | 6.29 | 6.26 | 25.3% | 11.2% |
+
+- Gauge head was 5.7 - 25.3% below the reference curve, about 13% on average. The gap grows with flow as suction-line loss rises.
+- After correction, head agrees with the reference curve to within 0.05 m at every point.
+- Scaled to 2900 rpm with the affinity laws, both speeds collapse onto one curve with 43 mm RMS scatter.
+- Calculated operating point at 2900 rpm: about 44 L/min at 9.1 m, slightly beyond the highest flow in the data.
+- Water-power uncertainty: 2.2 - 2.6%.
+
+**Note:** electrical input power is an estimate from a fitted relation (about 262.5 + 0.065Q² W at 2900 rpm and 17.5 W lower at 2400 rpm, Q in L/min), so the efficiency and specific energy values are estimates too.
+
+![Head curves](head_curves.webp)
+![Performance map](performance_map.webp)
+![Efficiency, power and uncertainty](efficiency_power_uncertainty.webp)
