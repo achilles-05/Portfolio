@@ -36,3 +36,11 @@ Universal Testing Machine, Vacuum pump, Python (NumPy, Pandas, Matplotlib)
 
 ![Layup](layup_and_coupon.png)
 
+## Files in This Folder
+
+| File | Description |
+|------|-------------|
+| `results_summary.txt` | Fibre content, strength, modulus and Weibull results |
+| `layup_and_coupon.png` | Lay-up and coupon diagram |
+
+The raw load-extension data is not stored in this folder.
