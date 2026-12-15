@@ -36,3 +36,12 @@ LabVIEW, NI DAQ, Python (NumPy, SciPy, Matplotlib)
 
 
 ![Spectrogram](spectrogram.png)
+
+## Files in This Folder
+
+| File | Description |
+|------|-------------|
+| `results_summary.txt` | Screech frequency, harmonics and sound levels at each pressure ratio |
+| `spectrogram.png` | Spectrogram of the microphone signal |
+
+The raw recordings and processing script are not stored in this folder.
