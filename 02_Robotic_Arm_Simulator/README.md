@@ -20,3 +20,5 @@ Python, NumPy, Matplotlib
 |------|-------------|
 | `DemoVideo_IKsimulator.mp4` | Demo video of the simulator running |
 | `gui.png` | Screenshot of the GUI |
+
+[Back to main portfolio](../README.md)
