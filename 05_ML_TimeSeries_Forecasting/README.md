@@ -28,3 +28,5 @@ Python, NumPy, Pandas, Matplotlib
 | `3.png` | Actual vs predicted, hybrid model |
 
 The notebooks forecast monthly graphite export values, so the project is a small example of commodity forecasting for a mined material. Each notebook asks for the data as a CSV upload when run in Google Colab.
+
+[Back to main portfolio](../README.md)
