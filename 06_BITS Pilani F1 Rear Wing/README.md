@@ -92,3 +92,5 @@ threads — recovering straight-line speed while sacrificing zero cornering down
 | `AIRFOIL DESIGN CHALLENGE.pdf` | Round 1 submission report |
 | `Airfoil_Design_Challenge_BITS.f3d` | Fusion 360 CAD model |
 | `Airfoil_Design_BITS.wbpj` | ANSYS Workbench project file |
+
+[Back to main portfolio](../README.md)
