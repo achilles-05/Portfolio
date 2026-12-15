@@ -44,3 +44,5 @@ Universal Testing Machine, Vacuum pump, Python (NumPy, Pandas, Matplotlib)
 | `layup_and_coupon.png` | Lay-up and coupon diagram |
 
 The raw load-extension data is not stored in this folder.
+
+[Back to main portfolio](../README.md)
