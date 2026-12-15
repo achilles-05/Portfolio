@@ -32,3 +32,5 @@ ANSYS Fluent, ANSYS Mechanical, MATLAB
 | `setup.png` | ANSYS Fluent setup |
 | `load_distribution.png` | Edgewise load along the blade span at 0° and 13° pitch |
 | `viv_contours.png` | Flow contours |
+
+[Back to main portfolio](../README.md)
