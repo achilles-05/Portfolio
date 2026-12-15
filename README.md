@@ -10,8 +10,9 @@ sector. My work spans pump and system curve analysis, CFD and FEA of rotating eq
 flow-induced vibration, CAD and fabrication drawings, and robotics and automation.
 
 I currently work onsite at MMAPT Robotics, Bosch Australia Headquarters (Clayton), keeping
-an automated robotic line running. Before that I worked at MEIL (power generation and oil and
-gas plant projects), WindStream Technologies (CFD and FEA of a helical turbine), Extrive
+an automated robotic line running. Before that I worked at MEIL (Padur-II Strategic
+Crude Oil Reserve, assisting senior engineers with its seepage water and effluent treatment
+system), WindStream Technologies (CFD and FEA of a helical turbine), Extrive
 Innovations (CAD and engineering drawings), Feynman Aerospace and Skyline Space. My research on vortex-induced vibrations in
 15 MW offshore wind turbine blades has been accepted at the 32nd International
 Congress on Sound and Vibration (ICSV32), Istanbul, July 2026 - placing my work
@@ -155,7 +156,7 @@ tensile-tested them to failure on a universal testing machine.
 ## Industry Experience
 
 - **MMAPT Robotics, Bosch Australia Headquarters** — *Product Processing Assistant (automated robotic line)* `Oct 2026 – Present`
-- **Megha Engineering & Infrastructures Ltd. [MEIL]** — *Summer Engineering Intern, Power Generation and Oil & Gas Plant Projects* `May – Jul 2026`
+- **Megha Engineering & Infrastructures Ltd. [MEIL]** — *Summer Engineering Intern, Crude Oil Reserve Project* `May – Jul 2026`
 - **WindStream Technologies Pvt. Ltd.** — *CFD Consultancy Project Intern* `Mar – May 2026`
 - **Feynman Aerospace** — *Engineering Aerodynamics Intern* `Nov 2025 – Jan 2026`
 - **Skyline Space** — *Payload Integration Intern* `Sep – Nov 2025`
