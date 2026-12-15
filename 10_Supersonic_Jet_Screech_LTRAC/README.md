@@ -45,3 +45,5 @@ LabVIEW, NI DAQ, Python (NumPy, SciPy, Matplotlib)
 | `spectrogram.png` | Spectrogram of the microphone signal |
 
 The raw recordings and processing script are not stored in this folder.
+
+[Back to main portfolio](../README.md)
