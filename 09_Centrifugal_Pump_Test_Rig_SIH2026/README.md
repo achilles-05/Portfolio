@@ -50,3 +50,17 @@ Python (NumPy, Pandas, Matplotlib)
 ![Head curves](head_curves.webp)
 ![Performance map](performance_map.webp)
 ![Efficiency, power and uncertainty](efficiency_power_uncertainty.webp)
+
+## Files in This Folder
+
+| File | Description |
+|------|-------------|
+| `Pump_Test_Rig.step` | CAD model of the rig, opens in any STEP-compatible CAD package |
+| `cad_model.webp` | Image of the CAD model |
+| `pump_test_data.csv` | Head, flow and power data at 2900 and 2400 rpm (11 points) |
+| `pump_analysis.py` | Python analysis script |
+| `head_curves.webp` | Head-flow curves |
+| `performance_map.webp` | Performance map |
+| `efficiency_power_uncertainty.webp` | Efficiency, power and uncertainty plots |
+
+Running `pump_analysis.py` saves three plots: `head_vs_flow.png`, `efficiency_vs_flow.png` and `system_curve_operating_point.png`.
