@@ -84,3 +84,11 @@ threads — recovering straight-line speed while sacrificing zero cornering down
 `XFOIL` `ANSYS Fluent` `SolidWorks` `Multi-Element Aerodynamics`
 `Boundary Layer Control` `Slot Gap Flow Control` `Vortex Management`
 `Kármán–Trefftz Trailing Edge` `Induced Drag Reduction` `Kutta Condition`
+
+## Files in This Folder
+
+| File | Description |
+|------|-------------|
+| `AIRFOIL DESIGN CHALLENGE.pdf` | Round 1 submission report |
+| `Airfoil_Design_Challenge_BITS.f3d` | Fusion 360 CAD model |
+| `Airfoil_Design_BITS.wbpj` | ANSYS Workbench project file |
