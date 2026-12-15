@@ -1,38 +1,40 @@
 # Shreeji Kumawat - Engineering Portfolio
 
-### Mechanical & Aerospace Engineer | Published Researcher
+### Mechanical Engineering Student | Fluid Systems & Equipment Design | Published Researcher
 
 ## About Me
 
-I am a third-year Mechanical Engineering student at Monash University, Melbourne,
-specialising in computational fluid dynamics, fluid-structure interaction, and autonomous
-systems. My work spans wind energy aeroelastics, UAV flight control, ML-integrated
-simulation pipelines, and robotic systems design.
+I am a third-year Mechanical Engineering (Honours) student at Monash University, Melbourne,
+focused on fluid systems, equipment design and simulation for the mining and oil and gas
+sector. My work spans pump and system curve analysis, CFD and FEA of rotating equipment,
+flow-induced vibration, CAD and fabrication drawings, and robotics and automation.
 
-I have experience at MMAPT Robotics, Bosch Australia (robotic automation), MEIL (power
-plant projects), WindStream Technologies (CFD for helical VAWTs), Feynman Aerospace
-and Skyline Space. My research on vortex-induced vibrations in
+I currently work onsite at MMAPT Robotics, Bosch Australia Headquarters (Clayton), keeping
+an automated robotic line running. Before that I worked at MEIL (power generation and oil and
+gas plant projects), WindStream Technologies (CFD and FEA of a helical turbine), Extrive
+Innovations (CAD and engineering drawings), Feynman Aerospace and Skyline Space. My research on vortex-induced vibrations in
 15 MW offshore wind turbine blades has been accepted at the 32nd International
 Congress on Sound and Vibration (ICSV32), Istanbul, July 2026 - placing my work
 among fewer than 2% of Indian submissions accepted to this conference.
 
-My long-term focus is advanced aerodynamics and energy systems engineering, with the
-goal of contributing to next-generation UAV and wind energy technology at a global level.
+I enjoy the hands-on side of engineering, where a drawing becomes working equipment. My
+long-term goal is to build a career in the mining and oil and gas sector, designing, testing
+and improving the fluid and process equipment that runs on site.
 
 ## Technical Skills
 
-**Simulation & Analysis**
-`ANSYS Fluent` `ANSYS Mechanical` `OpenFOAM` `OpenFAST` `XFOIL`
-`CFD` `FEA` `Fluid-Structure Interaction` `Turbulence Modelling` `Heat Transfer Analysis`
-`Compressible Flow` `Aeroacoustics` `Composite Testing`
+**Fluid Systems & Simulation**
+`Pump & System Curves` `Uncertainty Analysis` `CFD` `FEA` `ANSYS Fluent` `ANSYS Mechanical`
+`Fluid-Structure Interaction` `Turbulence Modelling` `Heat Transfer Analysis` `Compressible Flow`
+`OpenFOAM` `OpenFAST` `XFOIL`
 
-**CAD & Design**
-`SolidWorks` `CATIA` `Fusion 360` `AutoCAD`
-`3D Printing` `CNC Milling` `Wind Turbine Dynamics` `Drone Design`
+**Equipment Design & Manufacturing**
+`SolidWorks` `Autodesk Inventor` `Fusion 360` `Onshape` `AutoCAD` `CATIA`
+`Engineering Drawings & BOMs` `GD&T` `DFMA` `3D Printing` `CNC Milling` `Materials Testing`
 
-**Programming & ML**
-`Python` `MATLAB` `C++` `Simulink` `ROS`
-`Machine Learning` `Image Processing` `LabVIEW` `Arduino`
+**Software, Data Acquisition & Automation**
+`Python` `MATLAB` `Simulink` `LabVIEW` `C++` `ROS` `Arduino`
+`Signal Processing` `Machine Learning` `Image Processing`
 
 **Quantitative & Data**
 `Statistical Modelling` `Time-Series Analysis` `Alpha Research` `Signal Generation` `Backtesting`
@@ -41,11 +43,12 @@ goal of contributing to next-generation UAV and wind energy technology at a glob
 ## Projects
 
 ### 01 · Vortex-Induced Vibrations in Wind Turbine Blades
-**`CFD` `Aeroelastics` `Machine Learning` `ANSYS Fluent`**
+**`CFD` `Flow-Induced Vibration` `Offshore Energy` `Machine Learning` `ANSYS Fluent`**
 
-Aeroelastic CFD (dynamic meshing, k-ω SST) with a Gaussian Process model reconstructing
+Fluid-structure CFD (dynamic meshing, k-ω SST) with a Gaussian Process model reconstructing
 blade stress in 15 MW offshore wind turbine blades from sparse sensor data at ~0.8% RMSE.
-Derived a pitch control strategy reducing peak flap-wise stresses by ~20%.
+Derived a pitch control strategy reducing peak flap-wise stresses by ~20%. Vortex-induced
+vibration is also a key fatigue concern for offshore risers, subsea pipelines and pipework.
 
 > 📄 **Published Mar. 2026 — S. Kumawat, N. Datta, International Congress on Sound and
 > Vibration (ICSV32), Istanbul, Turkey. Peer-reviewed, accepted on the first attempt with
@@ -71,7 +74,7 @@ Enabled terrain traversal, payload delivery, and modular tool assembly.
 
 
 ### 04 · Autonomous Visual Navigation Drone
-**`MATLAB` `Simulink` `PID Control` `Image Processing`**
+**`MATLAB` `Simulink` `PID Control` `Automation` `Image Processing`**
 
 Fully autonomous Parrot Mambo drone simulation in MATLAB Simulink with custom
 flight logic, image-processing pipeline for real-time path detection, and PID-based
@@ -89,11 +92,12 @@ and performance monitoring applications.
 
 
 ### 06 · F1 Rear Wing Design & CFD Validation
-**`ANSYS Fluent` `Aerodynamics` `CFD` `Airfoil Design`**
+**`ANSYS Fluent` `CFD` `Flow Control` `Design Optimisation`**
 
 Multi-element F1 rear wing designed with custom airfoils, slot-gap flow control, and
 advanced endplate vortex management for maximum downforce under competition
-constraints. Reached Cl = 3.7, validated through CFD.
+constraints. Reached Cl = 3.7, validated through CFD. Managing boundary-layer separation
+under adverse pressure gradients is the same problem faced in pump and diffuser passages.
 
 > 🎯 **Top 10 of 6,800+ (National Finalist) — BITS Pilani APOGEE Airfoil Design, Feb 2026**
 
@@ -118,22 +122,22 @@ signal generation, and time-series analysis across global financial datasets.
 > 📊 **Appointed Research Consultant, WorldQuant Brain, 2026 — Currently Active**
 
 
-### 09 · Cold-Gas Thruster Static Test Stand
-**`SolidWorks` `Python` `Compressible Flow` `3D Printing` `Instrumentation`**
+### 09 · Centrifugal Pump Test Rig
+**`Pump Curves` `System Curves` `Uncertainty Analysis` `Python` `CAD`**
 
-Thrust stand designed in SolidWorks with a team of 6 and built from machined aluminium
-and 3D printed parts. Tested 3D printed converging and converging-diverging nozzles and
-compared measured thrust and mass flow with isentropic and choked-flow theory in Python.
-Traced a 12% thrust shortfall to regulator droop and throat roughness.
-
-> 🚀 **Smart India Hackathon SIH2026 — Aerospace Category, Mar 2026**
+CAD model (STEP) of a closed water loop rig around a 0.37 kW centrifugal pump: base frame,
+tank, suction and discharge lines, flow meter, gauges and VFD stand. A Python script takes an
+11-point head-flow dataset at 2900 and 2400 rpm, compares gauge head and corrected head
+(suction-line loss and gauge placement) with a reference curve, estimates overall efficiency and
+water-power uncertainty, and finds the operating point where the pump and system curves meet.
 
 
 ### 10 · Supersonic Jet Screech Tone Testing
-**`Python` `LabVIEW` `Aeroacoustics` `Signal Processing`**
+**`Python` `LabVIEW` `Data Acquisition` `Signal Processing` `Compressible Flow`**
 
 Identified the screech tone of an underexpanded supersonic jet from LabVIEW-acquired,
-high-sample-rate microphone data using Welch power spectral density analysis in Python.
+high-sample-rate microphone data using Welch power spectral density analysis in Python. The
+same spectral method is used in vibration and condition monitoring of rotating equipment.
 
 > 🔬 **LTRAC — Laboratory for Turbulence Research in Aerospace & Combustion, Monash University, Aug 2026**
 
@@ -150,17 +154,17 @@ tensile-tested them to failure on a universal testing machine.
 
 ## Industry Experience
 
-**MMAPT Robotics, Bosch Australia** — *Robotics & Automation Intern* `Aug – Oct 2026`
-**Megha Engineering & Infrastructures Ltd. [MEIL]** — *Mechanical Engineering Summer Intern, Power Plant Projects* `May – Jul 2026`
-**WindStream Technologies Pvt. Ltd.** — *CFD Intern* `Jan – Mar 2026`
-**Feynman Aerospace** — *Engineering Aerodynamics Intern* `Nov 2025 – Jan 2026`
-**Skyline Space** — *Payload Integration Intern* `Sep – Nov 2025`
-**Mahindra University Labs** — *Research Intern* `Jan – Jul 2025`
-**Extrive Innovations Pvt. Ltd.** — *Mechanical Design Intern (CAD)* `Oct – Dec 2024`
+- **MMAPT Robotics, Bosch Australia Headquarters** — *Product Processing Assistant (automated robotic line)* `Oct 2026 – Present`
+- **Megha Engineering & Infrastructures Ltd. [MEIL]** — *Summer Engineering Intern, Power Generation and Oil & Gas Plant Projects* `May – Jul 2026`
+- **WindStream Technologies Pvt. Ltd.** — *CFD Consultancy Project Intern* `Mar – May 2026`
+- **Feynman Aerospace** — *Engineering Aerodynamics Intern* `Nov 2025 – Jan 2026`
+- **Skyline Space** — *Payload Integration Intern* `Sep – Nov 2025`
+- **Mahindra University Labs** — *Research Intern* `Jan – Jul 2025`
+- **Extrive Innovations Pvt. Ltd.** — *Mechanical Design Intern (CAD)* `Oct – Dec 2024`
 
-*Currently based in Melbourne, Australia. Open to research collaborations,
-internship opportunities, and conversations about aerospace, CFD, and
-energy systems.*
+*Currently based in Melbourne, Australia. Open to internship
+opportunities and conversations about mining, oil and gas, pumps and fluid systems,
+and equipment design.*
 
 📧 shreejikumawat@gmail.com
 🔗 [linkedin.com/in/shreejik](https://www.linkedin.com/in/shreejik)
