@@ -43,6 +43,8 @@ and improving the fluid and process equipment that runs on site.
 
 ## Projects
 
+Each project has its own folder above, with a README and a guide to its files.
+
 ### 01 · Vortex-Induced Vibrations in Wind Turbine Blades
 **`CFD` `Flow-Induced Vibration` `Offshore Energy` `Machine Learning` `ANSYS Fluent`**
 
