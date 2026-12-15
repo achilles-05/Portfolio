@@ -64,3 +64,5 @@ Python (NumPy, Pandas, Matplotlib)
 | `efficiency_power_uncertainty.webp` | Efficiency, power and uncertainty plots |
 
 Running `pump_analysis.py` saves three plots: `head_vs_flow.png`, `efficiency_vs_flow.png` and `system_curve_operating_point.png`.
+
+[Back to main portfolio](../README.md)
