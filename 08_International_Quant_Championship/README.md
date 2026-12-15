@@ -35,3 +35,5 @@ This contains my 40 best-performing alphas generated during the WorldQuant Inter
 | `winning_alphas.py` | Alpha formulas with their Sharpe and fitness values |
 | `WorldQuant Challenge Gold Certificate.pdf` | Gold Level certificate |
 | `WorldQuant IQC2026 Stage 1 Certificate.pdf` | IQC2026 Stage 1 certificate |
+
+[Back to main portfolio](../README.md)
