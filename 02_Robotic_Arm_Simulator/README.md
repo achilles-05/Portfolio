@@ -13,3 +13,10 @@ Python, NumPy, Matplotlib
 
 ## Results
 ![gui](gui.png)
+
+## Files in This Folder
+
+| File | Description |
+|------|-------------|
+| `DemoVideo_IKsimulator.mp4` | Demo video of the simulator running |
+| `gui.png` | Screenshot of the GUI |
