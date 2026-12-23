@@ -1,13 +1,13 @@
 # Shreeji Kumawat - Engineering Portfolio
 
-### Mechanical Engineering Student | Fluid Systems & Equipment Design | Published Researcher
+### Mechanical Engineering Student | Published Researcher
 
 ## About Me
 
 I am a third-year Mechanical Engineering (Honours) student at Monash University, Melbourne,
-focused on fluid systems, equipment design and simulation for the mining and oil and gas
-sector. My work spans pump and system curve analysis, CFD and FEA of rotating equipment,
-flow-induced vibration, CAD and fabrication drawings, and robotics and automation.
+working across mechanical design, simulation, and robotics and automation. My work spans
+CAD and fabrication drawings, CFD and FEA, aerodynamics and flow-induced vibration, pump and
+system testing, and robot kinematics and control.
 
 I currently work onsite at MMAPT Robotics, Bosch Australia Headquarters (Clayton), keeping
 an automated robotic line running. Before that I worked at MEIL (Padur-II Strategic
@@ -18,22 +18,23 @@ Innovations (CAD and engineering drawings), Feynman Aerospace and Skyline Space.
 Congress on Sound and Vibration (ICSV32), Istanbul, July 2026 - placing my work
 among fewer than 2% of Indian submissions accepted to this conference.
 
-I enjoy the hands-on side of engineering, where a drawing becomes working equipment. My
-long-term goal is to build a career in the mining and oil and gas sector, designing, testing
-and improving the fluid and process equipment that runs on site.
+I enjoy the hands-on side of engineering, where a drawing becomes working hardware.
+I like working across disciplines, from aerospace and fluid systems to robotics and automation,
+and my long-term goal is to build a career designing, testing and improving machines that
+work reliably in the real world.
 
 ## Technical Skills
 
-**Fluid Systems & Simulation**
+**Fluids, Aerodynamics & Simulation**
 `Pump & System Curves` `Uncertainty Analysis` `CFD` `FEA` `ANSYS Fluent` `ANSYS Mechanical`
 `Fluid-Structure Interaction` `Turbulence Modelling` `Heat Transfer Analysis` `Compressible Flow`
 `OpenFOAM` `OpenFAST` `XFOIL`
 
-**Equipment Design & Manufacturing**
+**Mechanical Design & Manufacturing**
 `SolidWorks` `Autodesk Inventor` `Fusion 360` `Onshape` `AutoCAD` `CATIA`
 `Engineering Drawings & BOMs` `GD&T` `DFMA` `3D Printing` `CNC Milling` `Materials Testing`
 
-**Software, Data Acquisition & Automation**
+**Robotics, Automation & Software**
 `Python` `MATLAB` `Simulink` `LabVIEW` `C++` `ROS` `Arduino`
 `Signal Processing` `Machine Learning` `Image Processing`
 
@@ -166,8 +167,8 @@ tensile-tested them to failure on a universal testing machine.
 - **Extrive Innovations Pvt. Ltd.** — *Mechanical Design Intern (CAD)* `Oct – Dec 2024`
 
 *Currently based in Melbourne, Australia. Open to internship
-opportunities and conversations about mining, oil and gas, pumps and fluid systems,
-and equipment design.*
+opportunities and conversations about mechanical design, aerospace, robotics
+and automation.*
 
 📧 shreejikumawat@gmail.com
 🔗 [linkedin.com/in/shreejik](https://www.linkedin.com/in/shreejik)
