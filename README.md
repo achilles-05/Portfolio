@@ -1,174 +1,134 @@
-# Shreeji Kumawat - Engineering Portfolio
+# Shreeji Kumawat | Mechanical Engineering for Mining, Energy and Resources
 
-### Mechanical Engineering Student | Published Researcher
+**Pumps and rotating equipment · Mining equipment controls · Reliability and fault diagnosis · Offshore vibration and fatigue · Critical minerals**
 
-## About Me
+Third-year Mechanical Engineering (Honours) student at Monash University, Melbourne. I want to build
+my career in mining, energy and resources, on the equipment that keeps a site producing, and I am
+looking for a summer 2027/28 vacation program.
 
-I am a third-year Mechanical Engineering (Honours) student at Monash University, Melbourne,
-working across mechanical design, simulation, and robotics and automation. My work spans
-CAD and fabrication drawings, CFD and FEA, aerodynamics and flow-induced vibration, pump and
-system testing, and robot kinematics and control.
+[Website](https://achilles-05.github.io/Website/) · [LinkedIn](https://www.linkedin.com/in/shreejik) · shreejikumawat@gmail.com
 
-I currently work onsite at MMAPT Robotics, Bosch Australia Headquarters (Clayton), keeping
-an automated robotic line running. Before that I worked at MEIL (Padur-II Strategic
-Crude Oil Reserve, assisting senior engineers with its seepage water and effluent treatment
-system), WindStream Technologies (CFD and FEA of a helical turbine), Extrive
-Innovations (CAD and engineering drawings), Feynman Aerospace and Skyline Space. My research on vortex-induced vibrations in
-15 MW offshore wind turbine blades has been accepted at the 32nd International
-Congress on Sound and Vibration (ICSV32), Istanbul, July 2026 - placing my work
-among fewer than 2% of Indian submissions accepted to this conference.
+## Why resources
 
-I enjoy the hands-on side of engineering, where a drawing becomes working hardware.
-I like working across disciplines, from aerospace and fluid systems to robotics and automation,
-and my long-term goal is to build a career designing, testing and improving machines that
-work reliably in the real world.
+- **Oil and gas infrastructure:** interned at MEIL on the Padur-II Strategic Crude Oil Reserve, a 2.5 million tonne underground storage facility in unlined rock caverns. Assisted with documentation of the seepage water pumping and effluent treatment system, and drew pump skids and pipe supports for fabrication.
+- **Mining equipment:** built a virtual hydraulic excavator with a PLC that diagnoses its own faults.
+- **Offshore integrity:** co-authored a peer-reviewed paper on vortex-induced vibration, also a known fatigue concern for subsea pipelines and risers.
+- **Keeping plant running:** first-line fault finding on an automated robotic line at MMAPT Robotics.
 
-## Technical Skills
+## Start here
 
-**Fluids, Aerodynamics & Simulation**
-`Pump & System Curves` `Uncertainty Analysis` `CFD` `FEA` `ANSYS Fluent` `ANSYS Mechanical`
-`Fluid-Structure Interaction` `Turbulence Modelling` `Heat Transfer Analysis` `Compressible Flow`
-`OpenFOAM` `OpenFAST` `XFOIL`
+| Project | Sector | What it shows |
+|---|---|---|
+| [Virtual Hydraulic Excavator](https://achilles-05.github.io/virtual-excavator/) ([code](https://github.com/achilles-05/virtual-excavator)) | Mining equipment | Hydraulics, PLC control, 29 of 29 fault test cases diagnosed in simulation |
+| [Centrifugal Pump Test Rig](01_Centrifugal_Pump_Test_Rig) | Pumps, rotating equipment | Head shortfall traced to suction losses and gauge placement |
+| [Offshore Vortex-Induced Vibration](02_Offshore_Vortex_Induced_Vibration) | Offshore energy | CFD, fatigue, machine learning, peer-reviewed paper |
+| [Graphite Export Forecasting](03_Critical_Minerals_Graphite_Forecasting) | Critical minerals | Commodity forecasting in Python |
+| [Big Battery Black Box](https://achilles-05.github.io/big-battery-black-box/) ([code](https://github.com/achilles-05/big-battery-black-box)) | Energy storage | Condition monitoring, 95 of 100 simulated faults diagnosed correctly |
+| [Wind Farm Commissioning Twin](https://achilles-05.github.io/uungula-commissioning-twin/) ([code](https://github.com/achilles-05/uungula-commissioning-twin)) | Wind energy | Commissioning, punch lists, critical path |
 
-**Mechanical Design & Manufacturing**
-`SolidWorks` `Autodesk Inventor` `Fusion 360` `Onshape` `AutoCAD` `CATIA`
-`Engineering Drawings & BOMs` `GD&T` `DFMA` `3D Printing` `CNC Milling` `Materials Testing`
+## Technical skills
 
-**Robotics, Automation & Software**
-`Python` `MATLAB` `Simulink` `LabVIEW` `C++` `ROS` `Arduino`
-`Signal Processing` `Machine Learning` `Image Processing`
+**Rotating Equipment, Pumps & Fluid Systems**
+`Centrifugal Pumps` `Pump & System Curves` `Head & Efficiency Testing` `Affinity Laws` `VFD Speed Control` `Suction Losses` `Pipe Friction & Pressure Drop` `Flowmeter Calibration` `Heat Exchangers` `Hydraulic Systems (Simulated)` `Uncertainty Analysis`
 
-**Quantitative & Data**
-`Statistical Modelling` `Time-Series Analysis` `Alpha Research` `Signal Generation` `Backtesting`
+**Reliability, Integrity & Condition Monitoring**
+`Fault Finding & Diagnosis` `FMEA` `Vibration Analysis` `Vortex-Induced Vibration (VIV)` `Spectral Analysis (Welch PSD)` `Fatigue Analysis` `Materials & Tensile Testing` `Condition Monitoring Algorithms`
 
+**CFD, FEA & Simulation**
+`ANSYS Fluent` `ANSYS Mechanical / Workbench` `OpenFOAM` `OpenFAST` `Turbulence Modelling (k-ω SST, k-ε)` `RANS / URANS` `Dynamic Meshing` `Fluid-Structure Interaction (FSI)` `Heat Transfer Analysis` `Static, Fatigue & Buckling Analysis` `High Performance Computing`
+
+**Mechanical Design & Drawings**
+`SolidWorks` `Autodesk Inventor` `AutoCAD` `AutoCAD Civil 3D` `CATIA` `Creo Parametric` `Fusion 360` `Onshape` `Revit` `General Arrangement & Fabrication Drawings` `Bills of Materials` `Weld Symbols` `GD&T & Tolerance Stack-Ups` `Pump Skids & Pipe Supports` `DFMA`
+
+**Workshop & Fabrication**
+`MIG / TIG / Arc Welding` `Lathe` `Milling` `Drilling` `CNC Milling` `Sheet Metal Work` `Fitting, Tapping & Threading` `Laser Cutting` `3D Printing (FDM)`
+
+**Automation & Control**
+`PLC Programming (IEC 61131-3 Structured Text)` `PID & Closed-Loop Control` `Sensors & 4-20 mA Signals` `Pneumatics` `Conveyors & Material Handling` `Industrial Robotics` `OPC UA` `ROS / ROS2` `Simulink` `Arduino (C/C++)` `Raspberry Pi` `Machine Vision (OpenCV)`
+
+**Data & Machine Learning**
+`Python` `MATLAB` `Predictive Modelling` `Surrogate Modelling` `Time-Series Forecasting` `Uncertainty Quantification` `pandas` `NumPy / SciPy` `scikit-learn` `PyTorch` `Power BI` `LabVIEW` `C / C++` `Git & GitHub` `Streamlit`
 
 ## Projects
 
-Each project has its own folder above, with a README and a guide to its files.
+Each folder has a README with method, results and files.
 
-### 01 · Vortex-Induced Vibrations in Wind Turbine Blades
-**`CFD` `Flow-Induced Vibration` `Offshore Energy` `Machine Learning` `ANSYS Fluent`**
+### [01 · Centrifugal Pump Test Rig: Performance Testing and Head-Loss Diagnosis](01_Centrifugal_Pump_Test_Rig)
+**`Rotating Equipment` `Pump Curves` `VFD` `Performance Testing`**
 
-Fluid-structure CFD (dynamic meshing, k-ω SST) with a Gaussian Process model reconstructing
-blade stress in 15 MW offshore wind turbine blades from sparse sensor data at ~0.8% RMSE.
-Derived a pitch control strategy reducing peak flap-wise stresses by ~20%. Vortex-induced
-vibration is also a key fatigue concern for offshore risers, subsea pipelines and pipework.
+Led a team of 6 to design and build a closed water loop with a 0.37 kW centrifugal pump, throttling valve, flow meter and pressure gauges. Compared head and efficiency against flow at two VFD speeds, and traced an average 13% head shortfall to suction-side losses and gauge placement. Wrote the test report with uncertainty analysis, system curve and operating point. Judges' score: 94%.
 
-> 📄 **Published Mar. 2026 — S. Kumawat, N. Datta, International Congress on Sound and
-> Vibration (ICSV32), Istanbul, Turkey. Peer-reviewed, accepted on the first attempt with
-> unanimous reviewer scores of 10/10**
+> **Top 30 Nationally**
 
+### [02 · Vortex-Induced Vibration and Fatigue of Offshore Structures (15 MW Wind Turbine Blades)](02_Offshore_Vortex_Induced_Vibration)
+**`Offshore Energy` `Fatigue` `VIV` `ANSYS Fluent` `Machine Learning`**
 
-### 02 · Robotic Arm Inverse Kinematics Simulator
-**`Python` `Inverse Kinematics` `GUI` `Path Planning`**
+CFD with dynamic meshing (k-ω SST) to find the oscillating loads that shake a 15 MW offshore blade, and a Gaussian Process model that predicts root stress at untested conditions (about 0.8% RMSE). The recommended setpoint cut peak flap-wise stress by about 20% at 25 m/s. The same mechanism drives fatigue in subsea pipelines and risers.
 
-Full inverse kinematics simulator for a two-joint robotic arm with GUI-driven control,
-real-time animation, obstacle avoidance, and multi-path planning. 900+ line codebase.
-Won **1st Place with a perfect 100/100** at the AI Student of the Year Hackathon (Nov 2025).
+> **N. Datta, S. Kumawat, 32nd International Congress on Sound and Vibration (ICSV32), Istanbul, July 2026. Peer-reviewed, reviewer scores of 10/10.**
 
+### [03 · Critical Minerals: Graphite Export Forecasting](03_Critical_Minerals_Graphite_Forecasting)
+**`Graphite` `Commodity Forecasting` `Python` `Machine Learning`**
 
-### 03 · Urban Rescue Bot
-**`Fusion 360` `Mechanical Design` `Robotics`**
+Forecast monthly export values of graphite, a critical mineral used in battery anodes, using monthly data from 2017. Built and compared SARIMAX, LSTM, temporal convolutional and hybrid models, with log transforms to handle sharp spikes.
 
-Mechanically constrained rescue robot designed for post-earthquake navigation, debris
-handling, and multi-robot assistance. Designed and built in four hours.
-Enabled terrain traversal, payload delivery, and modular tool assembly.
+### [04 · High-Pressure Gas Jet Noise: Spectral Analysis](04_High_Pressure_Gas_Jet_Noise)
+**`Spectral Analysis` `Condition Monitoring` `LabVIEW` `Python`**
 
-> 🏆 **1st Place — IEEE Robotics Competition, Oct 2025**
+Identified the discharge tone of a high-pressure (underexpanded) air jet at five pressure ratios, from 10.9 to 19.6 kHz, within about 7% of an empirical model. Used Welch power spectral density in Python on microphone data logged in LabVIEW, the same spectral method used in vibration-based condition monitoring of rotating equipment.
 
+### [05 · Materials Testing: Tensile Testing to Failure of Composite Laminates](05_Materials_Tensile_Testing)
+**`Materials Testing` `Failure Modes` `UTM`**
 
-### 04 · Autonomous Visual Navigation Drone
-**`MATLAB` `Simulink` `PID Control` `Automation` `Image Processing`**
+Fabricated laminate coupons and tested them to failure on a universal testing machine. Compared stiffness and strength with theory and classified failure modes, the starting point for materials integrity and failure analysis work.
 
-Fully autonomous Parrot Mambo drone simulation in MATLAB Simulink with custom
-flight logic, image-processing pipeline for real-time path detection, and PID-based
-navigation control.
+### [06 · Flow Separation Control: Multi-Element Wing Design and CFD](06_Flow_Separation_Control_CFD)
+**`ANSYS Fluent` `CFD` `Design Optimisation`**
 
-> 🎯 **Qualified Round 1 nationally — MATLAB Minidrone Competition 2025**
+National finalist. Designed a two-element high-lift wing (an F1 rear wing) and sized the slot gap to keep flow attached under an adverse pressure gradient, the same problem that limits pump diffusers and expanding pipework. Validated in ANSYS Fluent.
 
+> **Top 10 of 6,800+**
 
-### 05 · ML Time-Series Forecasting for Engineering Data
-**`Python` `Machine Learning` `Time-Series Analysis`**
+### [07 · Rescue Robot for Unstable Ground and Debris](07_Rescue_Robot_Hazardous_Environments)
+**`Fusion 360` `Rough Terrain` `Payload Handling`**
 
-Machine learning pipeline for time-series forecasting applied to engineering sensor data.
-Covers feature engineering, model selection, and validation for predictive maintenance
-and performance monitoring applications.
+Designed a rescue robot for debris and collapsed structures inside a 4-hour limit: chassis, rough-terrain mobility, payload handling and tool changes.
 
+> **1st Place**
 
-### 06 · F1 Rear Wing Design & CFD Validation
-**`ANSYS Fluent` `CFD` `Flow Control` `Design Optimisation`**
+### [08 · GPS-Free Autonomous Drone Navigation (Simulation)](08_GPS_Free_Autonomous_Drone)
+**`Autonomy` `Computer Vision` `Simulink`**
 
-Multi-element F1 rear wing designed with custom airfoils, slot-gap flow control, and
-advanced endplate vortex management for maximum downforce under competition
-constraints. Reached Cl = 3.7, validated through CFD. Managing boundary-layer separation
-under adverse pressure gradients is the same problem faced in pump and diffuser passages.
+Simulated a drone that navigates by downward camera alone, with no GPS, using a real-time image-processing pipeline and PID control. GPS-free navigation is also what underground and confined-space inspection needs.
 
-> 🎯 **Top 10 of 6,800+ (National Finalist) — BITS Pilani APOGEE Airfoil Design, Feb 2026**
+> **National Qualifier**
 
+### [09 · Robotic Arm Kinematics and Operator Interface](09_Robotic_Arm_Remote_Operation)
+**`Automation` `Operator HMI` `Python`**
 
-### 07 · Satellite Imaging Scheduler — LEO Optimisation
-**`Python` `Optimisation` `Scheduling Algorithms` `TSP`**
+Scored a perfect 100/100. Wrote an inverse-kinematics solver and motion planner (900+ lines of Python) with an operator screen that turns target positions into safe joint movements, with reach limits, obstacle avoidance and automatic re-planning.
 
-Satellite imaging scheduling algorithm for LEO constellation management over northern
-Italy. Implemented off-nadir threshold filtering, tile reachability analysis, and TSP 2-opt
-quaternion minimisation for momentum-efficient scheduling.
+> **1st Runner-Up**
 
-> Developed during a 48-hour hackathon and achieved highest theoretical score of 1.28
+### [10 · Earth Observation Scheduling and Route Optimisation](10_Earth_Observation_Scheduling)
+**`Python` `Optimisation` `Route Planning` `Scheduling`**
 
-### 08 · WorldQuant Brain — Alpha Research
-**`Quantitative Finance` `Statistical Modelling` `Python` `Time-Series Analysis`**
+Schedules satellite images over a target area under strict pointing and stability limits, using feasibility filtering and a 2-opt route search. Final score 1.2756 in a 48-hour hackathon.
 
-Active quantitative research work as an appointed Research Consultant at WorldQuant
-Brain. Developing and backtesting systematic trading alphas using statistical modelling,
-signal generation, and time-series analysis across global financial datasets.
+### [11 · Statistical Modelling on Large Datasets](11_Statistical_Modelling_Large_Datasets)
+**`Python` `Statistics` `Time-Series Analysis`**
 
-> 🥇 **Gold Level — WorldQuant Challenge | Ranked 283rd in India, 3,400th Globally**
-> 📊 **Appointed Research Consultant, WorldQuant Brain, 2026 — Currently Active**
+Statistical models built for the International Quant Championship. Gold Level, top 2.3% of about 150,000 entrants.
 
+## Experience
 
-### 09 · Centrifugal Pump Test Rig
-**`Pump Curves` `System Curves` `Uncertainty Analysis` `Python` `CAD`**
+- **Summer Research Assistant (ASPIRE) - Wall Friction in Turbulent Channel Flow**, Monash Engineering `Nov 2026 - Present`
+- **Product Processing Assistant - Automated Robotic Line**, MMAPT Robotics, Bosch Australia Headquarters `Nov 2026 - Present`
+- **Engineering Intern - Padur-II Strategic Crude Oil Reserve**, Megha Engineering & Infrastructures Ltd. [MEIL] `May 2026 - Jul 2026`
+- **CFD Consultancy Intern - Wind Energy, Rotating Equipment**, WindStream Technologies Pvt. Ltd. `Mar 2026 - May 2026`
+- **Engineering Intern - Computational Fluid Dynamics**, Feynman Aerospace `Nov 2025 - Jan 2026`
+- **Project Intern - Fluid Dynamics**, Skyline Space `Oct 2025 - Nov 2025`
+- **Research Intern - Fluids, Heat Transfer and Instrumentation Laboratories**, Mahindra University (Virginia Tech collaboration) `Jan 2025 - Jul 2025`
+- **Mechanical Design Intern (CAD)**, Extrive Innovations Pvt. Ltd. `Oct 2024 - Dec 2024`
 
-CAD model (STEP) of a closed water loop rig around a 0.37 kW centrifugal pump: base frame,
-tank, suction and discharge lines, flow meter, gauges and VFD stand. A Python script takes an
-11-point head-flow dataset at 2900 and 2400 rpm, compares gauge head and corrected head
-(suction-line loss and gauge placement) with a reference curve, estimates overall efficiency and
-water-power uncertainty, and finds the operating point where the pump and system curves meet.
-
-
-### 10 · Supersonic Jet Screech Tone Testing
-**`Python` `LabVIEW` `Data Acquisition` `Signal Processing` `Compressible Flow`**
-
-Identified the screech tone of an underexpanded supersonic jet from LabVIEW-acquired,
-high-sample-rate microphone data using Welch power spectral density analysis in Python. The
-same spectral method is used in vibration and condition monitoring of rotating equipment.
-
-> 🔬 **LTRAC — Laboratory for Turbulence Research in Aerospace & Combustion, Monash University, Aug 2026**
-
-
-### 11 · Composite Laminate Fabrication & Tensile Testing
-**`Composites` `Materials Testing` `UTM` `Python`**
-
-Hand-laid and vacuum-bagged carbon and glass fibre laminate coupons, cured them, and
-tensile-tested them to failure on a universal testing machine.
-
-> 🔬 **Materials Science Laboratory, Mahindra University, Nov 2025**
-
-
-
-## Industry Experience
-
-- **MMAPT Robotics, Bosch Australia Headquarters** — *Product Processing Assistant (automated robotic line)* `Oct 2026 – Present`
-- **Megha Engineering & Infrastructures Ltd. [MEIL]** — *Summer Engineering Intern, Crude Oil Reserve Project* `May – Jul 2026`
-- **WindStream Technologies Pvt. Ltd.** — *CFD Consultancy Project Intern* `Mar – May 2026`
-- **Feynman Aerospace** — *Engineering Aerodynamics Intern* `Nov 2025 – Jan 2026`
-- **Skyline Space** — *Payload Integration Intern* `Sep – Nov 2025`
-- **Mahindra University Labs** — *Research Intern* `Jan – Jul 2025`
-- **Extrive Innovations Pvt. Ltd.** — *Mechanical Design Intern (CAD)* `Oct – Dec 2024`
-
-*Currently based in Melbourne, Australia. Open to internship
-opportunities and conversations about mechanical design, aerospace, robotics
-and automation.*
-
-📧 shreejikumawat@gmail.com
-🔗 [linkedin.com/in/shreejik](https://www.linkedin.com/in/shreejik)
+*Based in Melbourne. Open to relocating interstate for a summer 2027/28 mining, energy or resources vacation program.*
