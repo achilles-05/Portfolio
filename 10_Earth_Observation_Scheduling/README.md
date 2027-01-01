@@ -1,7 +1,6 @@
 # Earth Observation Scheduling and Route Optimisation
 
-## Why it matters in mining, energy and resources
-Resource companies use satellite imagery for exploration, stockpile and tailings monitoring. The scheduling core, visiting many targets under hard limits with the least movement (a travelling salesman problem), is also the shape of fleet dispatch and inspection route planning.
+Resource companies use satellite imagery for exploration, stockpile and tailings monitoring. The scheduling core, visiting many targets under hard limits with the least movement (a travelling salesman problem), is also the shape of haul fleet dispatch and route planning for inspection robots.
 
 **`Python` `Astrodynamics` `TSP Optimisation` `Scheduling Algorithms` `Orbital Mechanics`**
 
