@@ -1,18 +1,22 @@
-# GPS-Free Autonomous Drone Navigation (Simulation)
+# GPS-Free Autonomous Inspection Drone (Simulation)
 
-## Why it matters in mining, energy and resources
-GPS does not reach underground workings, tanks or stopes. This simulated drone navigates using only its downward camera, with recovery when it loses the line, which is the control problem behind autonomous inspection in confined spaces.
+GPS does not reach underground workings, stopes or tanks, so a robot inspecting them has to find its own way. This simulated drone navigates using only its downward camera and recovers by itself when it loses the line, which is the control problem behind autonomous inspection in confined spaces.
+
+**`Autonomy` `Machine Vision` `PID Control` `Flight Logic` `Simulink` `Stateflow`**
+
+> 🏁 **Qualified for the National Round - MATLAB Minidrone Competition 2025**
 
 ## Objective
-Develop and simulate autonomous navigation logic for a path following Parrot Mambo quadrotor platform.
+Develop and simulate autonomous navigation logic for a path-following Parrot Mambo quadrotor.
 
 ## Details
-- Designed and simulated a fully autonomous drone in Simulink using the Parrot Mambo, building custom flight logic, sensing, and control.
-- Utilised Computer vision and image processing to create a pipeline for thresholding, filtering, and binary path geometry extraction for navigation decisions.
-- Implemented PID control with autonomous turning, hovering, landing, and line-loss recovery in the 3D simulation environment.
+- Designed and simulated a fully autonomous drone in Simulink, with custom flight logic, sensing and control.
+- Built a machine vision pipeline (thresholding, filtering and path geometry extraction) that feeds the navigation decisions.
+- Wrote the flight logic as a Stateflow state machine: hover, turn, move and land.
+- Implemented PID control with autonomous turning, hovering, landing and line-loss recovery in the 3D simulation environment.
 
 ## Tools Used
-MATLAB, Simulink, Onramp
+MATLAB, Simulink, Stateflow
 
 ## Result
 ![1](1.png)
