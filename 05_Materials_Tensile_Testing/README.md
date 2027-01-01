@@ -1,6 +1,5 @@
 # Materials Testing: Tensile Testing to Failure of Composite Laminates
 
-## Why it matters in mining, energy and resources
 Asset integrity depends on knowing how a material fails and how much its strength varies. This project covers specimen preparation, testing to failure on a universal testing machine, failure mode classification and Weibull statistics. Composites are also used in pipe repair wraps and wear-resistant linings.
 
 **`Composites` `Materials Testing` `UTM` `Python` `Vacuum Bagging`**
