@@ -1,6 +1,5 @@
 # Vortex-Induced Vibration and Fatigue of Offshore Structures (15 MW Wind Turbine Blades)
 
-## Why it matters in mining, energy and resources
 Vortex-induced vibration (VIV) uses up the fatigue life of offshore wind turbine blades. The same mechanism is a known integrity concern for subsea pipelines, risers and pipework, where the engineering question is also when shedding locks on to a natural frequency and how to stay away from it.
 
 ## Objective
