@@ -1,7 +1,6 @@
 # Statistical Modelling on Large Datasets
 
-## Why it matters in mining, energy and resources
-Kept here as evidence of statistical modelling in Python on large, noisy time-series data. It is a finance competition, not a resources project.
+Statistical modelling in Python on large, noisy time-series data, from a quantitative finance competition.
 
 ## 🏆 Achievements
 - **Global Rank:** 3,4XX
