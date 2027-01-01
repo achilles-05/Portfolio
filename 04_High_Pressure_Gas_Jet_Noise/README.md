@@ -1,6 +1,5 @@
 # High-Pressure Gas Jet Noise: Spectral Analysis
 
-## Why it matters in mining, energy and resources
 High-pressure gas discharge through valves, vents and nozzles creates intense tonal noise. The method used here (Welch power spectral density, harmonic checks and a spectrogram) is also standard in vibration-based condition monitoring of rotating equipment, where a tone and its harmonics point to a specific fault.
 
 **`Python` `LabVIEW` `Aeroacoustics` `Signal Processing` `Compressible Flow`**
