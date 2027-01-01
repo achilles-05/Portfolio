@@ -1,6 +1,5 @@
 # Centrifugal Pump Test Rig: Performance Testing and Head-Loss Diagnosis
 
-## Why it matters in mining, energy and resources
 Centrifugal pumps move slurry, process water, dewatering flows and hydrocarbons on almost every mine, plant and terminal. This project covers the core reliability question for them: is the pump off its curve, and is the cause the pump or the system around it? Here the shortfall came from the suction side and gauge placement, not the pump.
 
 **`Pump Testing` `Python` `VFD Speed Control` `Affinity Laws` `System Curves` `Uncertainty Analysis`**
