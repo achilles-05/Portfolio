@@ -1,6 +1,5 @@
 # Critical Minerals: Graphite Export Forecasting
 
-## Why it matters in mining, energy and resources
 Graphite is a critical mineral and the main anode material in lithium-ion batteries. Forecasting volatile commodity exports is the same problem mining companies face in sales, stockpile and logistics planning: short data, seasonality and sudden spikes.
 
 ## Objective
