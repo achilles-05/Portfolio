@@ -1,6 +1,5 @@
 # Flow Separation Control: Multi-Element Wing Design and CFD
 
-## Why it matters in mining, energy and resources
 Flow separation under an adverse pressure gradient limits the efficiency of pump diffusers, fans and expanding pipework. This project uses a slot gap to re-energise the boundary layer and keep flow attached. The test case was an F1 rear wing for a national design challenge.
 
 **`ANSYS Fluent` `XFOIL` `Aerodynamics` `CFD` `Airfoil Design` `SolidWorks`**
