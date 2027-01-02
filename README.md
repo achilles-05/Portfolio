@@ -1,59 +1,59 @@
 # Shreeji Kumawat | Mechanical Engineering
 
-**Mining equipment & automated plant · Robotics & control · Reliability & fault diagnosis · Pumps & rotating equipment · Offshore vibration and fatigue · Critical minerals**
+**Mining equipment & automated plant · Industrial robotics & control · Reliability & fault diagnosis · Rotating equipment · Offshore structural integrity · Critical minerals**
 
-Third-year Mechanical Engineering (Honours) student at Monash University, Melbourne, building my career in Mining, Energy and Resources. My strongest area is robotics and automation, and I come to it from the mechanical side: I understand how a machine moves, wears and fails, and I add the sensors, PLC logic and code that help it run safely and find its own faults.
+Mechanical Engineering (Honours) at Monash University, Melbourne, building a career in Mining, Energy and Resources with focus on Robotics and Automation. Technical scope spans electro-hydraulic mobile plant, PLC control architecture, autonomous fault detection and isolation, robotic manipulation and motion planning, rotating equipment performance and structural dynamics, grounded in mechanical fundamentals: kinematics, load paths, wear and failure mechanisms.
 
 [Website](https://achilles-05.github.io/Website/) · [LinkedIn](https://www.linkedin.com/in/shreejik) · shreejikumawat@gmail.com
 
-## Industry Experience
+## Technical Experience
 
-- **Oil and gas infrastructure:** interned at MEIL on the Padur-II Strategic Crude Oil Reserve, a 2.5 million tonne underground storage facility in unlined rock caverns. Assisted with documentation of the seepage water pumping and effluent treatment system, and drew pump skids and pipe supports for fabrication.
-- **Automated plant:** Technical Assistant at MMAPT Robotics, helping run an automated robotic line with first-line fault finding on sensors, camera triggers, pneumatic grippers and air supply.
-- **Mining equipment:** built a virtual hydraulic excavator with a PLC that diagnoses its own faults and brings the machine to a safe state.
-- **Robotics for hard-to-reach places:** designed a tracked rescue robot for unstable ground (1st place, IEEE Robotics CAD Competition), a drone that navigates without GPS, and a robotic arm motion planner (perfect 100/100).
-- **Offshore integrity:** co-authored a peer-reviewed paper on vortex-induced vibration, also a known fatigue concern for subsea pipelines and risers.
+- **Subsurface oil and gas infrastructure:** Engineering Intern at MEIL on the Padur-II Strategic Crude Oil Reserve, a 2.5 million tonne storage facility in unlined rock caverns. Technical review and documentation of the cavern seepage dewatering and effluent treatment system, with general arrangement and fabrication drawings for pump skids and pipe supports.
+- **Industrial robotics:** Technical Assistant at MMAPT Robotics, operating and maintaining a conveyor-fed 6-axis automated line with first-line fault diagnosis across sensors, camera triggers, pneumatic end-effectors and compressed air supply.
+- **Mining equipment automation:** PLC-powered, end-to-end hydraulic excavator digital twin with autonomous fault detection, self-diagnostics and fail-safe shutdown.
+- **Field robotics and autonomy:** tracked search-and-rescue robot for unstable terrain (1st place, IEEE Robotics CAD Competition), GPS-denied inspection drone, and inverse-kinematics motion planner with automatic re-planning (perfect 100/100).
+- **Offshore structural integrity:** co-author of a peer-reviewed paper on vortex-induced vibration and fatigue loading, a degradation mechanism shared with subsea pipelines and risers.
 
 ## Project Showcase
 
-| Title | Sector | Description |
+| Project | Sector | Technical scope |
 |---|---|---|
-| [Virtual Hydraulic Excavator](https://achilles-05.github.io/virtual-excavator/) ([code](https://github.com/achilles-05/virtual-excavator)) | Mining equipment, automation | PLC control, hydraulics, automatic grade control, 29 of 29 fault test cases diagnosed in simulation |
-| [Centrifugal Pump Test Rig](01_Centrifugal_Pump_Test_Rig) | Pumps, rotating equipment | Head shortfall traced to suction losses and gauge placement |
-| [Rescue Robot for Unstable Ground](07_Rescue_Robot_Hazardous_Environments) | Robotics, hazardous environments | Tracked chassis, robotic arm and gripper, 1st place, IEEE Robotics CAD Competition |
-| [GPS-Free Inspection Drone](08_GPS_Free_Autonomous_Drone) | Robotics, autonomous inspection | Machine vision and PID control for places GPS does not reach, in simulation |
-| [Graphite Export Forecasting](03_Critical_Minerals_Graphite_Forecasting) | Critical minerals | Commodity forecasting in Python |
-| [Big Battery Black Box](https://achilles-05.github.io/big-battery-black-box/) ([code](https://github.com/achilles-05/big-battery-black-box)) | Energy storage | Condition monitoring, 95 of 100 simulated faults diagnosed correctly |
-| [Robotic Arm Motion Planner](09_Robotic_Arm_Remote_Operation) | Robotics, remote operation | Inverse kinematics, obstacle avoidance and operator screen, perfect 100/100 |
-| [Offshore Vortex-Induced Vibration](02_Offshore_Vortex_Induced_Vibration) | Offshore energy | CFD, fatigue, machine learning, peer-reviewed paper |
-| [Wind Farm Commissioning Twin](https://achilles-05.github.io/uungula-commissioning-twin/) ([code](https://github.com/achilles-05/uungula-commissioning-twin)) | Wind energy | Commissioning, punch lists, critical path |
+| [Virtual Hydraulic Excavator Digital Twin](https://achilles-05.github.io/virtual-excavator/) ([code](https://github.com/achilles-05/virtual-excavator)) | Mining equipment, automation | IEC 61131-3 PLC control, load-sensing electro-hydraulics, inverse-kinematics grade control, 29 of 29 fault cases isolated in software-in-the-loop testing |
+| [Centrifugal Pump Test Rig](01_Centrifugal_Pump_Test_Rig) | Rotating equipment, reliability | Head-capacity characterisation, affinity-law scaling, head deficit attributed to suction-side losses and gauge placement |
+| [Tracked Search-and-Rescue Robot](07_Rescue_Robot_Hazardous_Environments) | Robotics, hazardous environments | Tracked chassis, articulated manipulator and gripper, 1st place, IEEE Robotics CAD Competition |
+| [GPS-Denied Inspection Drone](08_GPS_Free_Autonomous_Drone) | Robotics, autonomous inspection | Machine vision navigation, Stateflow flight logic and closed-loop PID control, in simulation |
+| [Graphite Export Forecasting](03_Critical_Minerals_Graphite_Forecasting) | Critical minerals | SARIMAX, LSTM, TCN and hybrid residual-learning architectures |
+| [Big Battery Black Box](https://achilles-05.github.io/big-battery-black-box/) ([code](https://github.com/achilles-05/big-battery-black-box)) | Grid-scale energy storage | Model-based condition monitoring, 95 of 100 blind-test faults attributed correctly, zero false alarms |
+| [Robotic Arm Motion Planner](09_Robotic_Arm_Remote_Operation) | Robotics, teleremote operation | Inverse kinematics, collision detection, obstacle avoidance and operator HMI, perfect 100/100 |
+| [Offshore Vortex-Induced Vibration](02_Offshore_Vortex_Induced_Vibration) | Offshore energy, structural integrity | URANS CFD, overset dynamic meshing, Gaussian Process surrogate modelling, peer-reviewed paper |
+| [Wind Farm Commissioning Twin](https://achilles-05.github.io/uungula-commissioning-twin/) ([code](https://github.com/achilles-05/uungula-commissioning-twin)) | Wind energy | Commissioning sequence, punch list management, critical path, grid hold-point simulation |
 
-## Technical skills
+## Technical Skills
 
 **Rotating Equipment, Pumps & Fluid Systems**
-`Centrifugal Pumps` `Pump & System Curves` `Head & Efficiency Testing` `Affinity Laws` `VFD Speed Control` `Suction Losses` `Pipe Friction & Pressure Drop` `Flowmeter Calibration` `Heat Exchangers` `Hydraulic Systems (Simulated)` `Uncertainty Analysis`
+`Centrifugal Pump Performance Testing` `Pump & System Curve Analysis` `Operating Point Determination` `Affinity-Law Scaling` `VFD Speed Control` `Suction-Side Loss Diagnosis` `Pipe Friction & Head Loss` `Flowmeter Calibration` `Heat Exchanger Performance` `Load-Sensing Hydraulics (Simulated)` `Measurement Uncertainty Analysis`
 
 **Robotics, Automation & Control**
-`Automated Robotic Lines` `PLC Programming (IEC 61131-3 Structured Text)` `Interlocks, Alarms & Safe-State Logic` `PID & Closed-Loop Control` `Sensors & 4-20 mA Signals` `Pneumatics & Grippers` `Industrial Robotics` `Inverse Kinematics & Motion Planning` `Obstacle Avoidance` `GPS-Free Navigation` `ROS2 & Gazebo` `Machine Vision (OpenCV)` `Operator Screens (HMI)` `OPC UA` `Conveyors & Material Handling` `Simulink` `Stateflow` `Arduino (C/C++)` `Raspberry Pi`
+`Automated Robotic Lines` `6-Axis Industrial Robotics` `PLC Programming (IEC 61131-3 Structured Text)` `Fault Detection & Isolation` `Interlocks, Alarms & Safe-State Logic` `Feedforward & PID Closed-Loop Control` `4-20 mA Instrumentation` `OPC UA` `HMI Development` `Electro-Pneumatics & End-Effectors` `Inverse Kinematics & Motion Planning` `Collision Detection & Obstacle Avoidance` `GPS-Denied Navigation` `ROS2 & Gazebo` `Machine Vision (OpenCV)` `Conveyors & Materials Handling` `Simulink` `Stateflow` `Arduino (C/C++)` `Raspberry Pi`
 
 **Reliability, Integrity & Condition Monitoring**
-`Fault Finding & Diagnosis` `FMEA` `Vibration Analysis` `Vortex-Induced Vibration (VIV)` `Spectral Analysis (Welch PSD)` `Fatigue Analysis` `Materials & Tensile Testing` `Condition Monitoring Algorithms`
+`Fault Diagnosis & Root Cause Analysis` `FMEA` `Condition Monitoring Algorithms` `Vibration Analysis` `Vortex-Induced Vibration (VIV)` `Spectral Analysis (Welch PSD)` `Fatigue Assessment` `Tensile Testing & Failure Mode Classification` `Weibull Statistics`
 
 **Mechanical Design & Drawings**
-`SolidWorks` `Autodesk Inventor` `AutoCAD` `AutoCAD Civil 3D` `CATIA` `Creo Parametric` `Fusion 360` `Onshape` `Revit` `General Arrangement & Fabrication Drawings` `Bills of Materials` `Weld Symbols` `GD&T & Tolerance Stack-Ups` `Pump Skids & Pipe Supports` `Fixture Design` `DFMA`
+`SolidWorks` `Autodesk Inventor` `AutoCAD` `AutoCAD Civil 3D` `CATIA` `Creo Parametric` `Fusion 360` `Onshape` `Revit` `General Arrangement & Fabrication Drawings` `Bills of Materials` `Weld Symbols` `GD&T & Tolerance Stack-Ups` `Pump Skids & Pipe Supports` `Jig & Fixture Design` `DFMA`
 
 **CFD, FEA & Simulation**
-`ANSYS Fluent` `ANSYS Mechanical / Workbench` `OpenFOAM` `OpenFAST` `Turbulence Modelling (k-ω SST, k-ε)` `RANS / URANS` `Dynamic Meshing` `Fluid-Structure Interaction (FSI)` `Heat Transfer Analysis` `Static, Fatigue & Buckling Analysis` `High Performance Computing`
+`ANSYS Fluent` `ANSYS Mechanical / Workbench` `OpenFOAM` `OpenFAST` `Turbulence Modelling (k-ω SST, k-ε)` `RANS / URANS` `Direct Numerical Simulation (DNS)` `Overset & Dynamic Meshing` `Fluid-Structure Interaction (FSI)` `Conjugate Heat Transfer` `Static, Fatigue & Buckling Analysis` `High-Performance Computing (HPC)`
 
 **Workshop & Fabrication**
-`MIG / TIG / Arc Welding` `Lathe` `Milling` `Drilling` `CNC Milling` `Sheet Metal Work` `Fitting, Tapping & Threading` `Laser Cutting` `3D Printing (FDM)`
+`MIG / TIG / Arc Welding` `Lathe Turning` `Milling` `Drilling` `CNC Milling` `Sheet Metal Fabrication` `Fitting, Tapping & Threading` `Laser Cutting` `Additive Manufacturing (FDM)`
 
 **Data & Machine Learning**
-`Python` `MATLAB` `Predictive Modelling` `Surrogate Modelling` `Time-Series Forecasting` `Uncertainty Quantification` `pandas` `NumPy / SciPy` `scikit-learn` `PyTorch` `Power BI` `LabVIEW` `C / C++` `Git & GitHub` `Streamlit`
+`Python` `MATLAB` `Predictive Modelling` `Surrogate Modelling (Gaussian Process Regression)` `Time-Series Forecasting (SARIMAX, LSTM, TCN)` `Uncertainty Quantification` `pandas` `NumPy / SciPy` `scikit-learn` `PyTorch` `Power BI` `LabVIEW` `C / C++` `Git & GitHub` `Streamlit`
 
 
 ### Experience
 
 - **MMAPT Robotics (Bosch Australia Headquarters, Clayton), Megha Engineering & Infrastructures Ltd. (MEIL), WindStream Technologies, Extrive Innovations, Monash University Labs**
 
-*Based in Melbourne. Open to relocating interstate for a summer 2027/28 vacation program in robotics and automation, reliability, maintenance or mechanical engineering.*
+*Based in Melbourne, with availability to relocate interstate for a 2027/28 summer vacation program in robotics and automation, reliability, maintenance or mechanical engineering.*
