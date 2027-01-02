@@ -1,24 +1,24 @@
-# GPS-Free Autonomous Inspection Drone (Simulation)
+# GPS-Denied Autonomous Inspection Drone (Simulation)
 
-GPS does not reach underground workings, stopes or tanks, so a robot inspecting them has to find its own way. This simulated drone navigates using only its downward camera and recovers by itself when it loses the line, which is the control problem behind autonomous inspection in confined spaces.
+Satellite positioning does not penetrate underground workings, stopes or enclosed tanks, so autonomous inspection depends entirely on onboard perception. This simulated quadrotor navigates solely by downward-facing camera and recovers autonomously from line loss, addressing the core control problem behind robotic inspection in confined spaces.
 
-**`Autonomy` `Machine Vision` `PID Control` `Flight Logic` `Simulink` `Stateflow`**
+**`Autonomous Navigation` `Machine Vision` `PID Control` `Finite State Machine` `Simulink` `Stateflow`**
 
-> 🏁 **Qualified for the National Round - MATLAB Minidrone Competition 2025**
+> **Qualified for the National Round - MATLAB Minidrone Competition 2025**
 
 ## Objective
 Develop and simulate autonomous navigation logic for a path-following Parrot Mambo quadrotor.
 
-## Details
-- Designed and simulated a fully autonomous drone in Simulink, with custom flight logic, sensing and control.
-- Built a machine vision pipeline (thresholding, filtering and path geometry extraction) that feeds the navigation decisions.
-- Wrote the flight logic as a Stateflow state machine: hover, turn, move and land.
-- Implemented PID control with autonomous turning, hovering, landing and line-loss recovery in the 3D simulation environment.
+## Methodology
+- Developed the autonomous flight system in Simulink, integrating custom flight logic, sensing and control on a nonlinear multicopter model.
+- Engineered a machine vision pipeline (colour-channel thresholding, filtering and path geometry extraction) that supplies real-time navigation decisions.
+- Structured the flight logic as a Stateflow finite state machine: hover, turn, move and land.
+- Implemented closed-loop PID control with autonomous turning, hover, landing and line-loss recovery in the 3D simulation environment.
 
-## Tools Used
+## Tools
 MATLAB, Simulink, Stateflow
 
-## Result
+## Results
 ![1](1.png)
 
 ![](2.png)
@@ -35,11 +35,11 @@ MATLAB, Simulink, Stateflow
 
 | File | Description |
 |------|-------------|
-| `1.png` | Drone following the track in the 3D simulation |
-| `2.png` | Top-level Simulink model |
-| `3.png` | Track view with the binary path mask and camera feed |
-| `4.png` | Image-processing and path-detection logic |
+| `1.png` | Autonomous track following in the 3D simulation |
+| `2.png` | Top-level Simulink architecture |
+| `3.png` | Track view with binary path mask and camera feed |
+| `4.png` | Image processing and path detection logic |
 | `5.png` | State estimator |
-| `6.png` | Flight logic states: move, turn, hover and land |
+| `6.png` | Stateflow flight logic: move, turn, hover and land |
 
 [Back to main portfolio](../README.md)
