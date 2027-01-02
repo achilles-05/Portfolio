@@ -1,20 +1,20 @@
 # Robotic Arm Motion Planner and Operator Interface
 
-Remotely operated and automated equipment, from rock breakers on a mine to pipe handlers on a rig, relies on turning an operator's target into safe joint movements. This simulator does that for a two-joint robotic arm, with reach limits, obstacle avoidance and collision detection.
+Teleremote and automated equipment, from rock breakers on a mine to robotic pipe handlers on a rig, depends on converting an operator's target into collision-free joint trajectories. This simulator resolves that problem for a 2-DOF planar manipulator, with reach limits, obstacle avoidance and collision detection.
 
-**`Robotics` `Inverse Kinematics` `Motion Planning` `Obstacle Avoidance` `Operator HMI` `Python`**
+**`Inverse Kinematics` `Motion Planning` `Collision Detection` `Obstacle Avoidance` `Operator HMI` `Python`**
 
-> 🥈 **1st Runner-Up with a perfect 100/100 score - AI Student of the Year Hackathon 2025**
+> **1st Runner-Up with a perfect 100/100 score - AI Student of the Year Hackathon 2025**
 
 ## Objective
-Simulate inverse kinematics and motion planning for a 2-DOF robotic arm, driven from an operator screen.
+Simulate inverse kinematics and motion planning for a 2-DOF robotic manipulator, commanded from an operator HMI.
 
-## Details
-- Implemented inverse kinematics in Python (900+ lines) with multi-path planning, obstacle avoidance, collision detection and automatic re-planning.
-- Built an operator screen that turns a chosen target into animated joint movements, with live joint angles and distance to target.
-- Runs several algorithms in parallel in the backend to keep the movement smooth.
+## Methodology
+- Developed the inverse-kinematics solver and motion planner in Python (900+ lines), with multi-path planning, obstacle avoidance, collision detection and automatic re-planning.
+- Engineered an operator HMI that converts a selected end-effector target into animated joint-space motion, with live joint angle and distance-to-target telemetry.
+- Executes multiple algorithms concurrently in the backend to sustain smooth motion.
 
-## Tools Used
+## Tools
 Python, NumPy, Matplotlib
 
 ## Results
@@ -24,7 +24,7 @@ Python, NumPy, Matplotlib
 
 | File | Description |
 |------|-------------|
-| `DemoVideo_IKsimulator.mp4` | Demo video of the simulator running |
-| `gui.png` | Screenshot of the GUI |
+| `DemoVideo_IKsimulator.mp4` | Demonstration of the simulator in operation |
+| `gui.png` | Operator HMI |
 
 [Back to main portfolio](../README.md)
