@@ -1,39 +1,39 @@
-# Centrifugal Pump Test Rig: Performance Testing and Head-Loss Diagnosis
+# Centrifugal Pump Test Rig: Hydraulic Performance Characterisation and Root Cause Analysis
 
-Centrifugal pumps move slurry, process water, dewatering flows and hydrocarbons on almost every mine, plant and terminal. This project covers the core reliability question for them: is the pump off its curve, and is the cause the pump or the system around it? Here the shortfall came from the suction side and gauge placement, not the pump.
+Centrifugal pumps underpin slurry transport, process water, mine dewatering and hydrocarbon transfer across virtually every mine, plant and terminal. This project addresses the core reliability question: when a pump departs from its curve, does the deviation originate in the machine or in the surrounding hydraulic system? Root cause analysis attributed the head deficit to suction-side losses and gauge placement offset rather than pump degradation.
 
-**`Pump Testing` `Python` `VFD Speed Control` `Affinity Laws` `System Curves` `Uncertainty Analysis`**
+**`Centrifugal Pumps` `Performance Testing` `VFD Speed Control` `Affinity Laws` `System Curves` `Uncertainty Analysis` `Python`**
 
 ## Objective
-Smart India Hackathon SIH2026 (Mechanical Category). Design and build a closed water test loop for a 0.37 kW centrifugal pump and compare its head-flow performance with the problem-statement reference curve.
+Smart India Hackathon SIH2026 (Mechanical Category): design, fabricate and instrument a closed-loop water test rig for a 0.37 kW centrifugal pump, and benchmark its head-capacity performance against the specified reference curve.
 
-## Details
-- Led a team of 6 to design and build the loop - tank, 0.37 kW centrifugal pump, throttling valve, paddle-wheel flow meter, and suction and discharge pressure gauges.
-- CAD model of the rig in `Pump_Test_Rig.step` - base frame, water tank, suction and discharge lines, pump, flow meter, gauges and VFD stand.
-- Covered two motor speeds set with a VFD: 2900 rpm (12 - 42 L/min) and 2400 rpm (12 - 36 L/min).
-- Compared gauge head with the reference curve and traced the shortfall to suction-side losses and gauge placement.
-- Corrected the head for estimated suction-line loss and a constant 0.45 m gauge placement offset.
-- Checked the two speeds against each other with the affinity laws.
-- Built a system curve and calculated the operating point in Python.
-- Scored 94% from the judges and ranked in the top 30 nationally.
+## Methodology
+- Directed a 6-member team through design and fabrication of the rig: reservoir, 0.37 kW centrifugal pump, throttling valve, paddle-wheel flowmeter, and suction and discharge pressure gauges.
+- Developed the complete CAD assembly in `Pump_Test_Rig.step`: base frame, tank, suction and discharge lines, pump, flowmeter, gauges and VFD stand.
+- Characterised two shaft speeds under variable frequency drive control: 2900 rpm (12 - 42 L/min) and 2400 rpm (12 - 36 L/min).
+- Benchmarked indicated head against the reference curve and isolated the deficit to suction-side losses and gauge placement.
+- Applied corrections for estimated suction-line loss and a constant 0.45 m gauge placement offset.
+- Verified hydraulic similarity between both speeds through affinity-law scaling.
+- Constructed the system curve and resolved the operating point in Python.
+- Awarded 94% by the judging panel and ranked in the top 30 nationally.
 
 ![CAD model](cad_model.webp)
 
-## Analysis Steps
-1. Load `pump_test_data.csv` and calculate water power from flow and corrected head.
-2. Calculate the head deficit against the reference curve at each point.
-3. Plot head-flow and efficiency-flow curves for both speeds.
+## Analysis Pipeline
+1. Ingest `pump_test_data.csv` and compute hydraulic power from flow and corrected head.
+2. Quantify head deficit against the reference curve at every test point.
+3. Generate head-capacity and efficiency characteristics for both speeds.
 4. Intersect the 2900 rpm pump curve with the system curve (2.0 m static head, K = 0.0037 m/(L/min)²).
-5. Estimate water-power uncertainty from ±2% flow and ±0.10 m head.
+5. Propagate ±2% flow and ±0.10 m head uncertainty into hydraulic power.
 
-Run `python pump_analysis.py` with the CSV in the same folder.
+Execute `python pump_analysis.py` with the CSV in the same folder.
 
-## Tools Used
+## Tools
 Python (NumPy, Pandas, Matplotlib)
 
 ## Results
 
-| Speed [rpm] | Flow [L/min] | Gauge head [m] | Reference head [m] | Corrected head [m] | Gauge deficit | Efficiency (est.) |
+| Speed [rpm] | Flow [L/min] | Indicated head [m] | Reference head [m] | Corrected head [m] | Indicated deficit | Efficiency (est.) |
 |------|------|------|------|------|------|------|
 | 2900 | 12 | 11.29 | 11.97 | 12.02 | 5.7% | 8.7% |
 | 2900 | 24 | 10.19 | 11.29 | 11.24 | 9.7% | 14.7% |
@@ -43,11 +43,11 @@ Python (NumPy, Pandas, Matplotlib)
 | 2400 | 24 | 6.38 | 7.44 | 7.43 | 14.2% | 10.3% |
 | 2400 | 36 | 4.70 | 6.29 | 6.26 | 25.3% | 11.2% |
 
-- Gauge head was 5.7 - 25.3% below the reference curve, about 13% on average. The gap grows with flow as suction-line loss rises.
-- After correction, head agrees with the reference curve to within 0.05 m at every point.
-- Scaled to 2900 rpm with the affinity laws, both speeds collapse onto one curve with 43 mm RMS scatter.
-- Calculated operating point at 2900 rpm: about 44 L/min at 9.1 m, slightly beyond the highest flow in the data.
-- Water-power uncertainty: 2.2 - 2.6%.
+- Indicated head fell 5.7 - 25.3% below the reference curve, with a mean deficit of about 13%. The deficit widens with flow as suction-line losses escalate.
+- Following correction, head converges with the reference curve to within 0.05 m at every test point.
+- Affinity-law scaling to 2900 rpm collapses both speeds onto a single characteristic with 43 mm RMS scatter.
+- Computed operating point at 2900 rpm: approximately 44 L/min at 9.1 m, marginally beyond the maximum tested flow.
+- Hydraulic power uncertainty: 2.2 - 2.6%.
 
 ![Head curves](head_curves.webp)
 ![Performance map](performance_map.webp)
@@ -57,14 +57,14 @@ Python (NumPy, Pandas, Matplotlib)
 
 | File | Description |
 |------|-------------|
-| `Pump_Test_Rig.step` | CAD model of the rig, opens in any STEP-compatible CAD package |
-| `cad_model.webp` | Image of the CAD model |
-| `pump_test_data.csv` | Head, flow and power data at 2900 and 2400 rpm (11 points) |
-| `pump_analysis.py` | Python analysis script |
-| `head_curves.webp` | Head-flow curves |
+| `Pump_Test_Rig.step` | CAD assembly of the rig, compatible with any STEP-capable CAD package |
+| `cad_model.webp` | Render of the CAD assembly |
+| `pump_test_data.csv` | Head, flow and power data at 2900 and 2400 rpm (11 test points) |
+| `pump_analysis.py` | Python analysis pipeline |
+| `head_curves.webp` | Head-capacity curves |
 | `performance_map.webp` | Performance map |
 | `efficiency_power_uncertainty.webp` | Efficiency, power and uncertainty plots |
 
-Running `pump_analysis.py` saves three plots: `head_vs_flow.png`, `efficiency_vs_flow.png` and `system_curve_operating_point.png`.
+`pump_analysis.py` generates three plots: `head_vs_flow.png`, `efficiency_vs_flow.png` and `system_curve_operating_point.png`.
 
 [Back to main portfolio](../README.md)
