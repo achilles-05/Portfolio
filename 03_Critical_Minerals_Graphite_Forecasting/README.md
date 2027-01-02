@@ -1,17 +1,19 @@
 # Critical Minerals: Graphite Export Forecasting
 
-Graphite is a critical mineral and the main anode material in lithium-ion batteries. Forecasting volatile commodity exports is the same problem mining companies face in sales, stockpile and logistics planning: short data, seasonality and sudden spikes.
+Graphite is a critical mineral and the dominant anode material in lithium-ion batteries. Forecasting volatile commodity exports presents the same challenge that mining operations face in sales, stockpile and logistics planning: short records, seasonality and abrupt spikes.
+
+**`Commodity Forecasting` `SARIMAX` `LSTM` `Temporal Convolutional Networks` `Hybrid Residual Learning` `Python`**
 
 ## Objective
-Forecast monthly graphite export values to December 2027 and compare statistical and deep learning models.
+Forecast monthly graphite export value to December 2027 and benchmark statistical against deep learning architectures.
 
-## Details
-- Modelled monthly graphite export values from 2017 with SARIMAX, LSTM, TCN and hybrid SARIMAX + LSTM models
-- Used log transforms, differencing and scaling to handle sharp spikes in the series
-- Evaluated model performance on temporal datasets and predicted future patterns.
+## Methodology
+- Modelled monthly export value from 2017 with SARIMAX, stacked LSTM, temporal convolutional (TCN, dilation factors 1 to 32) and hybrid SARIMAX + LSTM residual-learning architectures.
+- Stabilised variance and suppressed trend and seasonality through log transformation, seasonal differencing and feature scaling.
+- Evaluated model performance with RMSE and MAPE, then generated recursive multi-step forecasts.
 
-## Tools Used
-Python, NumPy, Pandas, Matplotlib
+## Tools
+Python, TensorFlow / Keras, statsmodels, scikit-learn, NumPy, Pandas, Matplotlib
 
 ## Results
 ![1](1.png)
@@ -23,13 +25,13 @@ Python, NumPy, Pandas, Matplotlib
 | File | Description |
 |------|-------------|
 | `MH_SARIMA1_1.ipynb` | SARIMAX forecast |
-| `MH_LSTM1_1.ipynb` | LSTM forecast to December 2027 |
+| `MH_LSTM1_1.ipynb` | Stacked LSTM forecast to December 2027 |
 | `MH_TCN1_1.ipynb` | Temporal convolutional network (TCN) forecast |
 | `MH_Hybrid1_1.ipynb` | Hybrid SARIMAX + LSTM forecast |
-| `1.png` | Historical data and forecast to December 2027 |
+| `1.png` | Historical series and forecast to December 2027 |
 | `2.png` | Actual vs predicted, TCN |
 | `3.png` | Actual vs predicted, hybrid model |
 
-Each notebook asks for the data as a CSV upload when run in Google Colab.
+Each notebook requests the dataset as a CSV upload when executed in Google Colab.
 
 [Back to main portfolio](../README.md)
