@@ -1,6 +1,6 @@
 # Earth Observation Scheduling and Route Optimisation
 
-Resource companies use satellite imagery for exploration, stockpile and tailings monitoring. The scheduling core, visiting many targets under hard limits with the least movement (a travelling salesman problem), is also the shape of haul fleet dispatch and route planning for inspection robots.
+Satellite imagery supports mineral exploration, stockpile measurement and tailings monitoring across the resources sector. The scheduling core, visiting numerous targets under hard constraints with minimum actuation (a travelling salesman problem), is structurally equivalent to haul fleet dispatch and route planning for inspection robots.
 
 **`Python` `Astrodynamics` `TSP Optimisation` `Scheduling Algorithms` `Orbital Mechanics`**
 
@@ -8,22 +8,16 @@ Resource companies use satellite imagery for exploration, stockpile and tailings
 
 Satellite imaging scheduling algorithm developed during the 418 Hackathon (Track: Lost-In-Space) as part of team Binary Brains.
 
-Objective: Maximise imaging coverage of a ground Area of Interest (AOI) under strict
-physical constraints - off-nadir view limits, smear rate limits, slew stabilisation
-requirements - with minimal attitude control effort.
+Objective: maximise imaging coverage of a ground Area of Interest (AOI) under strict physical constraints (off-nadir view limits, smear rate limits, slew stabilisation requirements) with minimal attitude control effort.
 
 **Final Score: 1.2756**
 
 
 ## Key Technical Contributions
 
-### Bug Discovery - First Team to Identify Case 3 Failure
+### Simulator Defect Identification - First Team to Report the Case 3 Failure
 
-Within 4 hours, identified and formally reported a fundamental simulator bug in Case 3:
-the evaluator was enforcing the 60° limit on **zenith angle** rather than **off-nadir angle**.
-At ~500 km altitude with ~1,009 km cross-track offset, Earth curvature causes the zenith
-to systematically exceed 65°, making all Case 3 configurations mathematically
-unscorable. Confirmed by locally enforcing the correct formula - Case 3 worked perfectly.
+Within 4 hours, identified and formally reported a fundamental simulator defect in Case 3: the evaluator enforced the 60° limit on **zenith angle** rather than **off-nadir angle**. At ~500 km altitude with ~1,009 km cross-track offset, Earth curvature drives the zenith angle systematically beyond 65°, rendering all Case 3 configurations mathematically unscorable. Confirmed by enforcing the correct formulation locally, under which Case 3 executed successfully.
 
 ### Algorithm Pipeline
 
@@ -35,13 +29,9 @@ AOI Grid (Serpentine) → Feasibility Filter (Off-Nadir ≤ 59.2°)
 
 ### Constraint Handling
 
-- **Smear Limit (<0.05°/s):** Enforced strict 0.3s static Hold-Pad stabilisation before
-  every frame, guaranteeing 0.00°/s body rate - avoiding the greedy nadir-tracking trap
-- **Off-Nadir Limit (≤60°):** Mathematically locked footprint boundary to 59.2° tracking
-  angle to prevent physics-controller overshoot from breaching the hard limit
-- **Case 3 Partial Coverage:** Eastern 45% of AOI physically unreachable under
-  constraints - dynamically adapted to a tighter 5×4 grid covering the reachable
-  Western 55%
+- **Smear limit (<0.05°/s):** strict 0.3 s static hold-pad stabilisation enforced before every frame, guaranteeing a 0.00°/s body rate and avoiding the greedy nadir-tracking trap
+- **Off-nadir limit (≤60°):** footprint boundary locked to a 59.2° tracking angle to prevent controller overshoot from breaching the hard limit
+- **Case 3 partial coverage:** eastern 45% of the AOI physically unreachable under constraints, resolved by adapting dynamically to a tighter 5×4 grid covering the reachable western 55%
 
 
 ## Results
