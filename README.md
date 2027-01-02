@@ -9,7 +9,7 @@ Mechanical Engineering (Honours) at Monash University, Melbourne, building a car
 ## Technical Experience
 
 - **Subsurface oil and gas infrastructure:** Engineering Intern at MEIL on the Padur-II Strategic Crude Oil Reserve, a 2.5 million tonne storage facility in unlined rock caverns. Technical review and documentation of the cavern seepage dewatering and effluent treatment system, with general arrangement and fabrication drawings for pump skids and pipe supports.
-- **Industrial robotics:** Technical Assistant at MMAPT Robotics, operating and maintaining a conveyor-fed 6-axis automated line with first-line fault diagnosis across sensors, camera triggers, pneumatic end-effectors and compressed air supply.
+- **Industrial robotics:** Technical Intern at MMAPT Robotics, operating and maintaining a conveyor-fed 6-axis automated line with first-line fault diagnosis across sensors, camera triggers, pneumatic end-effectors and compressed air supply.
 - **Mining equipment automation:** PLC-powered, end-to-end hydraulic excavator digital twin with autonomous fault detection, self-diagnostics and fail-safe shutdown.
 - **Field robotics and autonomy:** tracked search-and-rescue robot for unstable terrain (1st place, IEEE Robotics CAD Competition), GPS-denied inspection drone, and inverse-kinematics motion planner with automatic re-planning (perfect 100/100).
 - **Offshore structural integrity:** co-author of a peer-reviewed paper on vortex-induced vibration and fatigue loading, a degradation mechanism shared with subsea pipelines and risers.
